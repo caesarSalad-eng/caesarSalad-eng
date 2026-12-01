@@ -60,3 +60,31 @@ ycaro = {
 <p>Nowdays I work with IT Suporte and as my first job I'm enjoy as much as I can. Here I'm working on my softskills, how i can deal with differents peoples, how I can deal with pressure in the workplace and I'm enjoying so much everything</p>
   
 </details>
+
+<details>
+
+<summary>Projects</summary>
+
+<samp>
+   
+<h3>📚<a target="_blank" href="https://github.com/caesarSalad-eng/Projeto-BookLogger">Projeto-Book-Logger</a></h3>
+    
+</samp>
+
+<p>Book Logger is a backend application built with Spring Boot and Java that works as a knowledge extraction tool. Its main goal is to catalog books that have been read or are currently being read and, more importantly, store the **"Lessons"** extracted from each book, such as quotes, summaries, and personal insights.</p>
+
+<samp>
+   
+<h3>🎒<a href = "https://github.com/caesarSalad-eng/CampusAchados">Campus-Achados</a></h3>
+    
+</samp>
+
+<p>A web application developed to help students and educational institutions manage lost and found items within the academic environment. The project allows users to register lost and found items, claim belongings, and organize the entire recovery process in a simple, modern, and intuitive way.</p>
+    
+</details>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
+</picture>
