@@ -1,9 +1,9 @@
-<h3 align="center">
+<h1 align="center">
     <samp>
         &gt; Hello!! I am
         <b><a target="_blank" href="https://www.linkedin.com/in/kendall-ycaro/">Kendall Ycaro</a></b>
     </samp>
-</h3>
+</h1>
 
 <h3> 👨🏻•👨‍💻 About Me </h3>
 
