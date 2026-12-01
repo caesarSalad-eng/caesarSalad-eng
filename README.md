@@ -49,8 +49,6 @@ ycaro = {
 
 <h5>📍 Faculdade Católica Imaculada Conceição do Recife</h5>
 
-<p>I'm currently doing Systems Analysis and Development (SAD) on a    .</p>
-
 <h3> 💼 Experience</h3>
 
 <h4>📆 2026 - currently</h4>
