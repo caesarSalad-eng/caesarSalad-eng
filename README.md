@@ -49,12 +49,14 @@ ycaro = {
 
 <h5>📍 Faculdade Católica Imaculada Conceição do Recife</h5>
 
+<p>I'm currently pursuing a degree in Analytics Software Development (ASD), and I'm truly enjoying this journey of exploring new programming languages, technologies, and tools. I love learning how to turn ideas into practical solutions, building applications that simplify everyday tasks and make life easier not only for myself, but for everyone around me.</p>
+
 <h3> 💼 Experience</h3>
 
 <h4>📆 2026 - currently</h4>
 
 <h5>📍 Faculdade CESPU Europa</h5>
 
-<p></p>
+<p>Nowdays I work with IT Suporte and as my first job I'm enjoy as much as I can. Here I'm working on my softskills, how i can deal with differents peoples, how I can deal with pressure in the workplace and I'm enjoying so much everything</p>
   
 </details>
